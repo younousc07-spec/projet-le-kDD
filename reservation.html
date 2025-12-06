@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOITURE DE LUXE</title>
+</head>
+<style>
+    .reservation {
+    padding: 70px 20px;
+    background: #f4f9ff;
+    text-align: center;
+}
+
+.reservation h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #0a2540;
+}
+
+.reservation p {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.reser-container {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#reservationForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#reservationForm input,
+#reservationForm select,
+#reservationForm textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+#reservationForm input,
+#reservationForm select,
+#reservationForm textarea:hover{
+    border:1px solid #00bcd4;
+}
+
+
+.btn-reser {
+    margin-top: 10px;
+    padding: 12px;
+    background: #00bcd4;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-reser:hover {
+    background: #0096a7ea;
+    transform: scale(1.05);
+}
+
+.reser-info {
+    background: #00bcd4;
+    color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.reser-info h3 {
+    margin-bottom: 15px;
+}
+
+.reser-info p {
+    margin: 10px 0;
+}
+
+
+</style>
+<body>
+    <section class="reservation">
+    <h2>Réservation en ligne</h2>
+    <p>Réservez votre service rapidement et facilement</p>
+
+    <div class="reser-container">
+        <form id="reservationForm">
+            <input type="text" placeholder="Nom complet" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Téléphone" required>
+
+            <select required>
+                <option value="">Choisir un service</option>
+                <option>Réparation</option>
+                <option>Location</option>
+            </select>
+
+            <input type="date" required>
+            <input type="time" required>
+
+            <textarea placeholder="Message" rows="4"></textarea>
+
+            <button type="submit" class="btn-reser">Réserver</button>
+        </form>
+
+        <div class="reser-info">
+             <div><img src="encient.jpg" alt="" style="width: 100%;height: 350px;"></div>
+            <h3>Informations</h3>
+            <p>📍 Abidjan, Côte d’Ivoire</p>
+            <p>📞 +225 ********66</p>
+            <p>⏰ Lun - Sam : 08h - 21h</p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
